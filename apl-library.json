@@ -1,20 +1,20 @@
 {
-  "name": "pyvrp",
-  "package": "pyvrp",
-  "version": "1.0.0",
-  "title": "مكتبة pyvrp — مكتبة pyvrp للغة APL للغة APL",
-  "description": "مكتبة pyvrp للغة APL. كلمات عربية للغة APL تلف حزمة pyvrp.",
-  "entry": "pyvrp_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyvrp"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyvrp"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyvrp"
+ "name": "pyvrp",
+ "package": "pyvrp",
+ "version": "1.0.0",
+ "title": "مكتبة pyvrp للغة APL",
+ "description": "مكتبة pyvrp للغة APL. كلمات عربية للغة APL تلف حزمة pyvrp.",
+ "entry": "pyvrp_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyvrp"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyvrp"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyvrp"
 }
