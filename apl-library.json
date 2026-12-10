@@ -3,7 +3,7 @@
  "package": "pyvrp",
  "version": "1.0.0",
  "title": "مكتبة pyvrp للغة APL",
- "description": "مكتبة pyvrp للغة APL. كلمات عربية للغة APL تلف حزمة pyvrp.",
+ "description": "حلّ مسائل توجيه المركبات بأسماء عربية: النماذج والبحث المحلي.",
  "entry": "pyvrp_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
